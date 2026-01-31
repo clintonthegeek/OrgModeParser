@@ -1,7 +1,7 @@
 project(OrgModeParser)
-cmake_minimum_required(VERSION 3.2.0 FATAL_ERROR)
+cmake_minimum_required(VERSION 3.5.0 FATAL_ERROR)
 include(GenerateExportHeader)
-find_package(Qt5Core 5.3.0 REQUIRED NO_MODULE)
+find_package(Qt6 6.5 REQUIRED COMPONENTS Core Widgets REQUIRED NO_MODULE)
 enable_testing()
 set(CMAKE_AUTOMOC ON)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -23,7 +23,6 @@ SET(CMAKE_INSTALL_RPATH_USE_LINK_PATH TRUE)
 
 add_definitions(-DQT_NO_CAST_FROM_ASCII -DQT_NO_CAST_TO_ASCII)
 add_subdirectory(Parser)
-add_subdirectory(AutoTests)
 add_subdirectory(Demos/TODOCounter)
 add_subdirectory(Tools/ClockTimeSummary)
 

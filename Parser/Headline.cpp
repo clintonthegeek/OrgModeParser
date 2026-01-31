@@ -96,7 +96,7 @@ QString Headline::mnemonic() const
 
 QString Headline::description() const
 {
-    return tr("%1 %3").arg(QString(), level(), QLatin1Char('*')).arg(caption());
+    return tr("%1 %2").arg(QString(level(), QLatin1Char('*')), caption());
 }
 
 bool Headline::isMatch(const QRegularExpression &pattern) const
