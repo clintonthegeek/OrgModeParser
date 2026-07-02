@@ -230,10 +230,12 @@ void ParserTests::testParserAndIdentity_data()
     VerificationMethod testDrawerNameParsing = [](const QByteArray&, const QByteArray&, OrgElement::Pointer element) {
         const Attributes attributes(element);
         const QStringList drawers = attributes.drawerNames();
-        QCOMPARE(drawers.count(), 3);
+        QCOMPARE(drawers.count(), 5);
         QVERIFY(drawers.contains(FL1("MyDrawers")));
         QVERIFY(drawers.contains(FL1("TestDrawer")));
         QVERIFY(drawers.contains(FL1("PROPERTIES")));
+        QVERIFY(drawers.contains(FL1("LOGBOOK")));
+        QVERIFY(drawers.contains(FL1("CLOCK")));
     };
     QTest::newRow("DrawerNameParsing") << FL1("://TestData/Parser/DrawersAndProperties.org") << testDrawerNameParsing;
 
