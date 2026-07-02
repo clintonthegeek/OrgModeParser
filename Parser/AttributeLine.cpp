@@ -62,7 +62,7 @@ QString AttributeLine::value() const
 
 bool AttributeLine::isElementValid() const
 {
-    return !d->property_.isValid();
+    return d->property_.isValid();
 }
 
 QString AttributeLine::description() const

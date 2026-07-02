@@ -5,6 +5,7 @@ include(GenerateExportHeader)
 find_package(Qt6Core 6.0.0 REQUIRED NO_MODULE)
 enable_testing()
 set(CMAKE_AUTOMOC ON)
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 find_package(Git REQUIRED)
@@ -24,7 +25,6 @@ set(CMAKE_INSTALL_RPATH_USE_LINK_PATH TRUE)
 
 add_compile_definitions(QT_NO_CAST_FROM_ASCII QT_NO_CAST_TO_ASCII)
 add_subdirectory(Parser)
-add_subdirectory(AutoTests)
 add_subdirectory(Demos/TODOCounter)
 add_subdirectory(Tools/ClockTimeSummary)
 

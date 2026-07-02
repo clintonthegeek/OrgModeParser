@@ -96,7 +96,9 @@ Attributes::Vector Attributes::fileAttributes() const
 /** @brief For the element, return the drawer names that are defined. */
 const QStringList Attributes::drawerNames() const
 {
-    static const QStringList defaults = QStringList() << QStringLiteral("PROPERTIES");
+    static const QStringList defaults = QStringList() << QStringLiteral("PROPERTIES")
+                                                      << QStringLiteral("LOGBOOK")
+                                                      << QStringLiteral("CLOCK");
     try {
         const QString drawersAttribute = fileAttribute(QString::fromLatin1("DRAWERS"));
         const QStringList names = drawersAttribute.split(QRegularExpression(QLatin1String("\\s+")));
